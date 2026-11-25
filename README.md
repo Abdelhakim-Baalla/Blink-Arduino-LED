@@ -1,5 +1,7 @@
 # Arduino Blink Sketch
 
+[Programme de clignotement](https://github.com/Abdelhakim-Baalla/Blink-Arduino-LED/blob/main/Blink-Arduino-LED.ino)
+
 ![Arduino](https://img.shields.io/badge/Arduino-Uno_R3-blue)
 
 A simple "Hello World" project for Arduino that blinks the built-in LED (Pin 13) with a custom timing pattern: **1 second ON, 0.5 seconds OFF**.
